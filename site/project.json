@@ -1,0 +1,8 @@
+{
+  "repo": "sairohitp/18CSC304J-CD",
+  "branch": "master",
+  "title": "Compiler Design Lab (18CSC304J)",
+  "description": "Compiler design lab: lexical analyser, NFA and DFA, FIRST and FOLLOW, predictive, shift-reduce and LR(0) parsing, DAGs.",
+  "accent": "#e67700",
+  "app": null
+}
